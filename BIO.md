@@ -1,5 +1,15 @@
 # Bio
 
+## Current profile copy | November 30, 2026
+
+Professional experience since January 2018. Based in Lahore, Pakistan; open to remote work and relocation with employer sponsorship.
+
+**Short GitHub bio (146 characters):** Senior full-stack engineer in Lahore, Pakistan. React, TypeScript, Node.js, GraphQL, PostgreSQL and MCP. SaaS, mobile apps and browser extensions.
+
+**Professional overview:** I build production SaaS and cross-platform applications with React, TypeScript, Node.js, GraphQL and PostgreSQL. At Perkforce, I led full-stack delivery and contributed most of the code as part of the engineering team, working across web, mobile, Slack and Microsoft Teams. My independent work includes LifeWell, Rent Party, ClearHire, Video Controls Plus, ZTools, AChat, WindowSweep, Native Update, Waylock, CallVault and this portfolio. My AI engineering work includes LLM APIs, retrieval-augmented generation, agents and Model Context Protocol (MCP).
+
+This profile copy supersedes the September variants and historical product counts below. It intentionally does not claim that every project is live, open source, or a solo build.
+
 Canonical bio copy for Ahsan Mahmood, in every length a surface asks for. **One home:** change it here, then
 propagate. Every fact below is verified — see [Facts this bio is built on](#facts).
 
