@@ -10,7 +10,7 @@
 <h1 align="center">Ahsan Mahmood</h1>
 
 <p align="center">
-  <b>Full-Stack Software Developer</b> &middot; SaaS, cross-platform mobile, browser extensions, open source
+  <b>Senior Full-Stack Engineer</b> &middot; SaaS, cross-platform mobile, browser extensions, open source
 </p>
 
 <p align="center">
@@ -44,8 +44,7 @@
 <a id="about"></a>
 ## 👋 About&nbsp;[#](#about)
 
-I am a full-stack developer with 8+ years building SaaS products end to end — from the data model and
-security rules through to the store listing.
+I’m Ahsan Mahmood (aoneahsan), a senior full-stack engineer based in Lahore, Pakistan. I’ve built production software since 2018, from data models and APIs through web interfaces, native releases, and store listings.
 
 Most of what I ship follows one pattern: **a single React and TypeScript codebase that becomes a web app,
 an Android app and a browser extension**, running on infrastructure that costs nothing to operate. Where a
@@ -57,10 +56,29 @@ Based in Lahore, Pakistan, working remotely. My complete, always-current portfol
 app](https://play.google.com/store/apps/details?id=com.aoneahsan.app).
 
 **What I work with** — React 19, TypeScript, Capacitor, Firebase, Supabase, Laravel, Cloudflare Workers,
-Flutter, Tauri, WXT, TanStack, Tailwind.
+Flutter, Tauri, WXT, TanStack, Tailwind, Node.js, GraphQL, PostgreSQL, LLM APIs, and Model Context Protocol (MCP).
 
 <a id="featured"></a>
 ## ⭐ Featured work&nbsp;[#](#featured)
+
+### Selected portfolio projects
+
+1. [Perkforce](https://perkforce.com/) — employee benefits SaaS; full-stack contribution as part of the engineering team.
+2. [LifeWell](https://lifewell.aoneahsan.com/) — a workspace for family, routines, work and memories.
+3. [Rent Party](https://rentparty.aoneahsan.com/) — a turn-based property trading game.
+4. [ClearHire](https://clearhire.aoneahsan.com/) — CV building, application tracking and employment confirmations.
+5. [Video Controls Plus](https://vcpeai.aoneahsan.com/) — browser playback controls, shortcuts and A–B loops.
+6. [ZTools](https://ztools.zaions.com/) — web utilities for text, data, media and developer workflows.
+7. [Ahsan Mahmood Portfolio](https://aoneahsan.com/) — project catalogue, technical writing and engineering work.
+8. [AChat](https://achat.aoneahsan.com/) — real-time temporary rooms and private conversations.
+9. [WindowSweep](https://windowsweep.aoneahsan.com/) — Windows cleanup with dry-run previews and reports.
+10. [Native Update](https://nativeupdate.aoneahsan.com/) — signed web bundle delivery and staged rollouts for Capacitor.
+11. [Waylock](https://waylock.aoneahsan.com/) — a multi-stop Android trip planner, in pre-release.
+12. [CallVault](https://callvault.aoneahsan.com/) — an Android recording library with import and capture where supported.
+
+[Browse the full portfolio](https://aoneahsan.com/projects).
+
+### Product catalogue
 
 Sixteen products, in the order they are ranked on the site. Each block opens to what it does and
 every channel it actually ships on. The bullets are the feature list the product page itself
