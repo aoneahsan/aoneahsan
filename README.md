@@ -85,13 +85,13 @@ every channel it actually ships on. The bullets are the feature list the product
 publishes — not a summary written for this page.
 
 <details>
-<summary><b>ZTools</b> — A privacy-first developer and power-user toolbox covering 20 categories, where the work happens in your browser rather than on someone's server.</summary>
+<summary><b>ZTools</b> — Hundreds of tools for text, files, code and data, covering 20 categories. Many run entirely in your browser, and each tool says when it needs a server.</summary>
 
-- Mostly client-side processing (files stay on-device)
-- BYOK AI Growth Suite (10 SEO/AEO/GEO tools)
-- ZTools Pro tier + white-label license verification
-- Published Android app + browser extension
-- Prerendered static HTML pages for AI search
+- Hundreds of tools in 20 categories
+- Many tools run in your browser, and each one says when it needs a server
+- Growth Suite for website audits, content, keywords and AI brand checks
+- Your own AI key, or the shared AI allowance in your plan
+- White-label licence and source buyout
 
 [🌐 Web](https://ztools.zaions.com) · [🤖 Google Play](https://play.google.com/store/apps/details?id=com.zaions.ztools) · [🧩 Chrome](https://chromewebstore.google.com/detail/ztools-300+-utility-tools/olkionpeobbpgmlfigafppbkniomelle)
 
@@ -160,13 +160,13 @@ publishes — not a summary written for this page.
 </details>
 
 <details>
-<summary><b>Trizlink</b> — Branded short links, link-in-bio pages, click analytics and a suite of utilities.</summary>
+<summary><b>Trizlink</b> — Short links, link-in-bio pages and click reports in one workspace, on the web and Android.</summary>
 
-- URL shortening with custom slugs & branded links
-- Link-in-bio builder with drag-and-drop ordering
-- Click analytics with breakdowns (D3 + visx)
-- Custom domains, workspaces & team invites
-- 51-page in-app tools suite (8 categories)
+- Short links with a slug you choose, and a destination you can change later
+- Passwords, expiry dates, click caps and A/B splits
+- A QR code for every link
+- Link-in-bio builder with drag-and-drop blocks
+- Click reports by device, referrer, country and time
 
 [🌐 Web](https://trizlink.com) · [🤖 Google Play](https://play.google.com/store/apps/details?id=com.trizlink.app)
 
@@ -220,13 +220,13 @@ publishes — not a summary written for this page.
 </details>
 
 <details>
-<summary><b>Anonymous Chat AI (AChat)</b> — No-signup chat.</summary>
+<summary><b>Anonymous Chat AI (AChat)</b> — Personal chats, groups, communities and anonymous rooms that need no account, on the web and Android.</summary>
 
-- No-signup, share-a-link chat
-- Optional in-browser E2E encryption (Web Crypto)
-- 10-day auto-deletion via Firestore TTL
-- TipTap composer (slash commands, @mentions, reactions)
-- Multi-file upload queue + image lightbox + voice memos
+- Anonymous rooms with no account and no phone number
+- End-to-end encrypted personal chats and private groups
+- Rooms you can lock with a password, encrypted on your device
+- Room messages deleted after 10 days unless someone keeps the room
+- Groups, and communities with channels and threads
 
 [🌐 Web](https://achat.aoneahsan.com) · [🤖 Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.achat)
 
