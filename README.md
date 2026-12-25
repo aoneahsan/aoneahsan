@@ -64,8 +64,8 @@ Flutter, Tauri, WXT, TanStack, Tailwind, Node.js, GraphQL, PostgreSQL, LLM APIs,
 ### Selected portfolio projects
 
 1. [Perkforce](https://perkforce.com/) — employee benefits SaaS; full-stack contribution as part of the engineering team.
-2. [LifeWell](https://lifewell.aoneahsan.com/) — a workspace for family, routines, work and memories.
-3. [Rent Party](https://rentparty.aoneahsan.com/) — a turn-based property trading game.
+2. [LifeWell](https://lifewellapp.com/) — a workspace for family, routines, work and memories.
+3. [Rent Party](https://playrentparty.com/) — a turn-based property trading game.
 4. [ClearHire](https://clearhire.aoneahsan.com/) — CV building, application tracking and employment confirmations.
 5. [Video Controls Plus](https://vcpeai.aoneahsan.com/) — browser playback controls, shortcuts and A–B loops.
 6. [ZTools](https://ztools.zaions.com/) — web utilities for text, data, media and developer workflows.
@@ -138,7 +138,7 @@ publishes — not a summary written for this page.
 - 10 languages including RTL Arabic
 - Browser extension (food-safety + reminders)
 
-[🌐 Web](https://lifewell.aoneahsan.com/) · [🤖 Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.lifewell) · [📚 Docs](https://lifewell-docs.aoneahsan.com)
+[🌐 Web](https://lifewellapp.com/) · [🤖 Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.lifewell) · [📚 Docs](https://docs.lifewellapp.com)
 
 → [Full details on aoneahsan.com](https://aoneahsan.com/projects/com.aoneahsan.lifewell)
 
