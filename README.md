@@ -72,7 +72,7 @@ Flutter, Tauri, WXT, TanStack, Tailwind, Node.js, GraphQL, PostgreSQL, LLM APIs,
 7. [Ahsan Mahmood Portfolio](https://aoneahsan.com/) — project catalogue, technical writing and engineering work.
 8. [AChat](https://achat.aoneahsan.com/) — real-time temporary rooms and private conversations.
 9. [WindowSweep](https://windowsweep.aoneahsan.com/) — Windows cleanup with dry-run previews and reports.
-10. [Native Update](https://nativeupdate.aoneahsan.com/) — signed web bundle delivery and staged rollouts for Capacitor.
+10. [Native Update](https://nativeupdate.com/) — signed web bundle delivery and staged rollouts for Capacitor.
 11. [Waylock](https://waylock.aoneahsan.com/) — a multi-stop Android trip planner, in pre-release.
 12. [CallVault](https://callvault.aoneahsan.com/) — an Android recording library with import and capture where supported.
 
@@ -183,7 +183,7 @@ publishes — not a summary written for this page.
 - Signed bundles + crash-rollback safety
 - Release-management CLI (bundle create/sign/verify)
 
-[🌐 Web](https://nativeupdate.aoneahsan.com/) · [📦 npm](https://www.npmjs.com/package/native-update)
+[🌐 Web](https://nativeupdate.com/) · [📦 npm](https://www.npmjs.com/package/native-update)
 
 → [Full details on aoneahsan.com](https://aoneahsan.com/projects/com.aoneahsan.nativeupdate)
 
@@ -338,7 +338,7 @@ listed as names with nothing behind them.
 | [Bazaaro](https://aoneahsan.com/projects/com.aoneahsan.bazaaro) | A trust-first classifieds marketplace (OLX alternative) with escrow, verified identity,… | [🌐](https://bazaaro.aoneahsan.com "Web") |
 | [Corra](https://aoneahsan.com/projects/com.aoneahsan.corra) | A unified SaaS for K-12 teachers that keeps planning, grading, SPED/IEP, comms, and beh… | [🌐](https://corra.aoneahsan.com "Web") |
 | [DoorNest](https://aoneahsan.com/projects/com.aoneahsan.doornest) | A cross-platform Flutter app that matches roommates by lifestyle, then helps them split… | [🌐](https://doornest.aoneahsan.com "Web") |
-| [Empora for WooCommerce](https://aoneahsan.com/projects/com.aoneahsan.empora) | Freemium WooCommerce suite — WP plugin with a 35+ module React admin, SaaS dashboard an… | [🌐](https://empora.aoneahsan.com "Web") |
+| [Empora for WooCommerce](https://aoneahsan.com/projects/com.aoneahsan.empora) | Freemium WooCommerce suite — WP plugin with a 35+ module React admin, SaaS dashboard an… | [🌐](https://emporacommerce.com "Web") |
 | [Growthify (All-in-One Shopify Suite)](https://aoneahsan.com/projects/com.aoneahsan.growthify) | Embedded Shopify app suite with a 50-block storefront theme extension and merchant grow… | [🌐](https://growthify.aoneahsan.com "Web") |
 | [Legal Eagle Law Firm](https://aoneahsan.com/projects/com.legaleaglelaws.app) | Legal-tech SaaS: an AI-prerendered marketing site, a ~15 | <sub>client-hosted</sub> |
 | [LinkedIn Posts Automation](https://aoneahsan.com/projects/com.aoneahsan.a1la) | A Cloudflare Worker plus Supabase system that auto-publishes pre-written LinkedIn posts… | [🌐](https://a1la.aoneahsan.com "Web") |
